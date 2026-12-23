@@ -1,0 +1,765 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Waffcha — 100% Veg Waffle &amp; Dessert Café | Boring Road, Patna</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3858e9ca9910d5e3===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-yellow': '#FFC928',
+        'on-brand-yellow': '#0F1B31',
+        'brand-peach': '#F5B6A4',
+        'on-brand-peach': '#0F1B31',
+        'brand-slate': '#58647D',
+        'on-brand-slate': '#FFFFFF',
+        'brand-teal': '#159D88',
+        'on-brand-teal': '#00201A',
+        'cta-teal': '#0E7C6B',
+        'on-cta-teal': '#FFFFFF',
+        'cream': '#FFF1D8',
+        'on-cream': '#0F1B31',
+        'cream-soft': '#FFF8EB',
+        'surface': '#FFFFFF',
+        'on-surface': '#0F1B31',
+        'on-surface-muted': '#3B475F',
+        'outline': '#58647D',
+        'outline-soft': '#E5D5B5',
+        'yellow-deep': '#D4A500',
+        'peach-soft': '#FFEDE8',
+        'teal-soft': '#E3F7F3',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'success': '#0E7C6B',
+        'on-success': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Fredoka"', 'sans-serif'],
+        'headline': ['"Fredoka"', 'sans-serif'],
+        'editorial': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '68px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'editorial-italic': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.75px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-cream text-on-cream font-body antialiased selection:bg-brand-peach selection:text-on-brand-peach">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- NAVBAR -->
+    <header class="sticky top-0 z-50 bg-surface border-b-2 border-on-surface">
+      <div class="max-w-[1280px] mx-auto px-gutter-md md:px-gutter-xl py-gutter-sm flex items-center justify-between gap-gutter-md">
+        <!-- Official Waffcha Logo (exact artwork from storefront) -->
+        <a href="#home" class="flex items-center gap-gutter-sm shrink-0 group" aria-label="Waffcha Home">
+          <div class="w-14 h-14 md:w-16 md:h-16 rounded-full overflow-hidden border-2 border-on-surface bg-brand-yellow shadow-[2px_2px_0_#0F1B31] group-hover:-translate-y-0.5 transition-transform duration-state-change ease-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBnld7JtYyL9_daeavZ_d52LniA1SI6HFhQ1LgNDfUcsbIuTSVYUSLi3b0074ZOKkE-128_ZcAs_7OIpiLrfcxTzuir2gEcxMYR80te3YKMwp5hW_IGl8GftExNi0k8SvdiOM7MDUc_OgrTRzOozGsuwyV7VdMGL7nfSQem_h_O10KURI5P4haRMtFGtIqDux3xLStqn3lDJZ2EOnM68w1UPubnz9Xmrt1CYV3OIix1BT3QMQ0Ch76mlFGS" alt="Official Waffcha 1995 scalloped badge logo" class="w-full h-full object-cover bg-brand-yellow" data-stitch-original-src="a64a24961877d0bf===../../images/waffcha_brand_logo.jpg">
+          </div>
+          <div class="hidden sm:flex flex-col">
+            <span class="font-label text-label-sm uppercase tracking-widest text-brand-slate" data-design-text-token="label-sm">Boring Road, Patna</span>
+            <span class="font-editorial italic text-body-md text-cta-teal" data-design-text-token="body-md">100% Vegetarian Café</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="#home" class="font-label text-label-lg uppercase tracking-wider text-on-surface hover:text-cta-teal transition-colors duration-state-change" data-design-text-token="label-lg">Home</a>
+          <a href="#menu" class="font-label text-label-lg uppercase tracking-wider text-on-surface hover:text-cta-teal transition-colors duration-state-change" data-design-text-token="label-lg">Menu</a>
+          <a href="#story" class="font-label text-label-lg uppercase tracking-wider text-on-surface hover:text-cta-teal transition-colors duration-state-change" data-design-text-token="label-lg">Our Story</a>
+          <a href="#gallery" class="font-label text-label-lg uppercase tracking-wider text-on-surface hover:text-cta-teal transition-colors duration-state-change" data-design-text-token="label-lg">Gallery</a>
+          <a href="#visit" class="font-label text-label-lg uppercase tracking-wider text-on-surface hover:text-cta-teal transition-colors duration-state-change" data-design-text-token="label-lg">Visit Us</a>
+        </nav>
+
+        <!-- Actions -->
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-primary -->
+          <a href="#visit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm md:py-gutter-md rounded-full bg-cta-teal text-on-cta-teal border-2 border-on-surface shadow-[3px_3px_0_#0F1B31] hover:-translate-y-0.5 active:translate-y-0 transition-transform duration-state-change ease-state-change">
+            <span class="font-label text-label-lg uppercase tracking-wider" data-design-text-token="label-lg">Order Now</span>
+          </a>
+
+          <!-- Mobile menu button -->
+          <!-- COMPONENT: button-icon -->
+          <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-brand-yellow text-on-brand-yellow border-2 border-on-surface shadow-[2px_2px_0_#0F1B31]">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-menu-panel" hidden class="lg:hidden bg-cream border-t-2 border-on-surface px-gutter-lg py-gutter-lg">
+        <nav aria-label="Mobile navigation" class="flex flex-col gap-gutter-md">
+          <a href="#home" class="font-headline text-headline-md text-on-cream hover:text-cta-teal" data-design-text-token="headline-md">Home</a>
+          <a href="#menu" class="font-headline text-headline-md text-on-cream hover:text-cta-teal" data-design-text-token="headline-md">Menu</a>
+          <a href="#story" class="font-headline text-headline-md text-on-cream hover:text-cta-teal" data-design-text-token="headline-md">Our Story</a>
+          <a href="#gallery" class="font-headline text-headline-md text-on-cream hover:text-cta-teal" data-design-text-token="headline-md">Gallery</a>
+          <a href="#visit" class="font-headline text-headline-md text-on-cream hover:text-cta-teal" data-design-text-token="headline-md">Visit Us</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 1. HERO SECTION (Vibrant Golden-Yellow Storefront Fascia) -->
+      <section id="home" class="bg-brand-yellow text-on-brand-yellow border-b-2 border-on-surface overflow-hidden">
+        <div class="max-w-[1280px] mx-auto px-gutter-md md:px-gutter-xl py-gutter-xl md:py-section">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+            <!-- Left Column: Editorial Headline, Supporting Text, 100% VEG Graphic & CTAs -->
+            <div class="lg:col-span-6 flex flex-col items-start gap-gutter-lg">
+              <!-- Storefront-inspired 100% VEG Teal Badge + 1995 Callout -->
+              <div class="flex flex-wrap items-center gap-gutter-md">
+                <!-- COMPONENT: badge-veg -->
+                <span data-component-id="badge-veg" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-cta-teal text-on-cta-teal border-2 border-on-brand-yellow shadow-[3px_3px_0_#0F1B31]">
+                  <span class="w-3 h-3 rounded-full bg-surface border border-on-cta-teal" aria-hidden="true"></span>
+                  <span class="font-label text-label-lg uppercase tracking-wider" data-design-text-token="label-lg">100% VEG</span>
+                </span>
+                <span class="font-editorial italic text-editorial-italic text-on-brand-yellow" data-design-text-token="editorial-italic">
+                  Boring Road, Patna
+                </span>
+              </div>
+
+              <h1 class="font-display text-display-xl-mobile md:text-display-xl text-on-brand-yellow uppercase tracking-tight text-balance" data-design-text-token="display-xl">
+                WAFFLES THAT MAKE YOU GO WOW!
+              </h1>
+
+              <p class="font-body text-body-lg text-on-brand-yellow max-w-prose text-pretty" data-design-text-token="body-lg">
+                Freshly made happiness. A little sweetness in every bite.
+              </p>
+
+              <!-- Hero CTAs -->
+              <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+                <!-- COMPONENT: button-primary -->
+                <a href="#menu" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-cta-teal text-on-cta-teal border-2 border-on-brand-yellow shadow-[4px_4px_0_#0F1B31] hover:-translate-y-0.5 transition-transform duration-state-change ease-state-change">
+                  <span class="font-label text-label-lg uppercase tracking-wider" data-design-text-token="label-lg">EXPLORE MENU</span>
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_downward</span>
+                </a>
+
+                <!-- COMPONENT: button-secondary -->
+                <a href="#visit" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-surface text-on-surface border-2 border-on-surface shadow-[4px_4px_0_#0F1B31] hover:bg-cream transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">location_on</span>
+                  <span class="font-label text-label-lg uppercase tracking-wider" data-design-text-token="label-lg">FIND OUR CAFE</span>
+                </a>
+              </div>
+
+              <!-- Storefront Signage Echo Strip -->
+              <div class="pt-gutter-md border-t-2 border-on-brand-yellow/30 w-full flex flex-wrap items-center gap-gutter-lg">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-on-brand-yellow text-[20px]" aria-hidden="true">bakery_dining</span>
+                  <span class="font-label text-label-sm uppercase tracking-wider text-on-brand-yellow" data-design-text-token="label-sm">Waffles &amp; Pancakes</span>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-on-brand-yellow text-[20px]" aria-hidden="true">icecream</span>
+                  <span class="font-label text-label-sm uppercase tracking-wider text-on-brand-yellow" data-design-text-token="label-sm">Lollies &amp; Sundaes</span>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-on-brand-yellow text-[20px]" aria-hidden="true">local_cafe</span>
+                  <span class="font-label text-label-sm uppercase tracking-wider text-on-brand-yellow" data-design-text-token="label-sm">Thick Shakes</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Column: Large Waffle Centerpiece + Official Logo Medallion -->
+            <div class="lg:col-span-6 relative">
+              <div class="relative rounded-xl overflow-hidden border-2 border-on-surface bg-cream shadow-[8px_8px_0_#0F1B31]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBscgPeWD7svGUW1Hn1qZ6JGk83hGOGiZ6p_DB1zXMgVx25a8k0HepVSH0E4RADgVU2I7LM9yPHsS4F4LB_sab65ke0ZIFz1dEx_IiQfCSGmfQ0qxhGQ3HG_rpV_Xunh0aHaFusi2RVFrIW6wZ_XgbtUY4LZdp3DpXF369Fb2gwc9rCzVgKC3a3K0DSqOc92roid7bYbAedKiSqbIH_GVFu7k_o5FSpwQMrYw77EB_rDho0Dow" alt="Freshly baked golden Belgian waffle drizzled with melted chocolate and topped with strawberries" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="f2e187b8cd8465a3===../../images/hero_waffle.jpg">
+                <!-- Bottom Editorial Annotation Bar -->
+                <div class="bg-surface border-t-2 border-on-surface px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+                  <span class="font-editorial italic text-editorial-italic text-on-surface" data-design-text-token="editorial-italic">
+                    Crisp outside. Cloud-soft inside.
+                  </span>
+                  <span class="font-label text-label-sm uppercase tracking-wider px-gutter-md py-gutter-xs rounded-full bg-peach-soft text-on-brand-peach border border-on-surface" data-design-text-token="label-sm">
+                    Fresh Off The Iron
+                  </span>
+                </div>
+              </div>
+
+              <!-- Overlapping Official Waffcha Logo Medallion -->
+              <div class="hidden sm:block absolute -top-6 -right-4 md:-right-6 w-32 h-32 md:w-36 md:h-36 rounded-full overflow-hidden border-2 border-on-surface bg-brand-yellow shadow-[4px_4px_0_#0F1B31] rotate-3">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBnld7JtYyL9_daeavZ_d52LniA1SI6HFhQ1LgNDfUcsbIuTSVYUSLi3b0074ZOKkE-128_ZcAs_7OIpiLrfcxTzuir2gEcxMYR80te3YKMwp5hW_IGl8GftExNi0k8SvdiOM7MDUc_OgrTRzOozGsuwyV7VdMGL7nfSQem_h_O10KURI5P4haRMtFGtIqDux3xLStqn3lDJZ2EOnM68w1UPubnz9Xmrt1CYV3OIix1BT3QMQ0Ch76mlFGS" alt="Waffcha 1995 Official Logo" class="w-full h-full object-cover bg-brand-yellow" data-stitch-original-src="a64a24961877d0bf===../../images/waffcha_brand_logo.jpg">
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- STOREFRONT TICKER BAND -->
+      <div class="bg-cta-teal text-on-cta-teal border-b-2 border-on-surface py-gutter-sm px-gutter-md overflow-hidden">
+        <div class="max-w-[1280px] mx-auto flex flex-wrap items-center justify-between gap-gutter-md text-center">
+          <span class="font-label text-label-sm uppercase tracking-widest" data-design-text-token="label-sm">★ 100% VEGETARIAN DESSERT CAFÉ</span>
+          <span class="font-label text-label-sm uppercase tracking-widest hidden sm:inline" data-design-text-token="label-sm">★ WAFFLES · PANCAKES · LOLLIES · SUNDAES · SHAKES</span>
+          <span class="font-label text-label-sm uppercase tracking-widest" data-design-text-token="label-sm">★ BORING ROAD, PATNA</span>
+        </div>
+      </div>
+
+      <!-- 2. MENU EXPERIENCE (6 Categories, Asymmetrical Editorial Layout, Placeholder Slots) -->
+      <section id="menu" class="bg-cream text-on-cream py-section px-gutter-md md:px-gutter-xl border-b-2 border-on-surface">
+        <div class="max-w-[1280px] mx-auto">
+
+          <!-- Section Header + Filter Pills -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-end mb-gutter-xl">
+            <div class="lg:col-span-7 flex flex-col gap-gutter-sm">
+              <span class="font-editorial italic text-editorial-italic text-cta-teal" data-design-text-token="editorial-italic">
+                Crafted fresh to order
+              </span>
+              <h2 class="font-display text-display-lg-mobile md:text-display-lg text-on-cream uppercase tracking-tight" data-design-text-token="display-lg">
+                THE WAFFCHA MENU
+              </h2>
+            </div>
+            <div class="lg:col-span-5">
+              <p class="font-body text-body-md text-on-surface-muted text-pretty" data-design-text-token="body-md">
+                Six joyful dessert categories—from crisp golden waffles and fluffy pancakes to waffle sandwiches, lollies, sundaes, and chilled shakes. Menu item names and prices will be updated once finalized.
+              </p>
+            </div>
+          </div>
+
+          <!-- Interactive Category Filter Bar -->
+          <div class="flex flex-wrap items-center gap-gutter-sm mb-gutter-xl" role="tablist" aria-label="Menu categories">
+            <button type="button" data-filter="all" class="menu-filter-btn px-gutter-lg py-gutter-sm rounded-full bg-on-cream text-surface border-2 border-on-cream font-label text-label-lg uppercase tracking-wider transition-colors duration-state-change">All Categories</button>
+            <button type="button" data-filter="waffles" class="menu-filter-btn px-gutter-lg py-gutter-sm rounded-full bg-surface text-on-surface border-2 border-on-surface hover:bg-brand-yellow font-label text-label-lg uppercase tracking-wider transition-colors duration-state-change">Waffles</button>
+            <button type="button" data-filter="pancakes" class="menu-filter-btn px-gutter-lg py-gutter-sm rounded-full bg-surface text-on-surface border-2 border-on-surface hover:bg-brand-yellow font-label text-label-lg uppercase tracking-wider transition-colors duration-state-change">Pancakes</button>
+            <button type="button" data-filter="sandwiches" class="menu-filter-btn px-gutter-lg py-gutter-sm rounded-full bg-surface text-on-surface border-2 border-on-surface hover:bg-brand-yellow font-label text-label-lg uppercase tracking-wider transition-colors duration-state-change">Waffle Sandwiches</button>
+            <button type="button" data-filter="lollies" class="menu-filter-btn px-gutter-lg py-gutter-sm rounded-full bg-surface text-on-surface border-2 border-on-surface hover:bg-brand-yellow font-label text-label-lg uppercase tracking-wider transition-colors duration-state-change">Lollies</button>
+            <button type="button" data-filter="sundaes" class="menu-filter-btn px-gutter-lg py-gutter-sm rounded-full bg-surface text-on-surface border-2 border-on-surface hover:bg-brand-yellow font-label text-label-lg uppercase tracking-wider transition-colors duration-state-change">Sundaes</button>
+            <button type="button" data-filter="shakes" class="menu-filter-btn px-gutter-lg py-gutter-sm rounded-full bg-surface text-on-surface border-2 border-on-surface hover:bg-brand-yellow font-label text-label-lg uppercase tracking-wider transition-colors duration-state-change">Shakes &amp; Beverages</button>
+          </div>
+
+          <!-- Asymmetrical 2-Column Editorial Grid of the 6 Menu Categories -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl">
+
+            <!-- 1. Waffles (Featured Wide Card) -->
+            <article data-category="waffles" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="menu-card md:col-span-2 bg-surface text-on-surface border-2 border-on-surface rounded-lg overflow-hidden shadow-[6px_6px_0_#0F1B31] grid grid-cols-1 lg:grid-cols-12">
+              <div class="lg:col-span-7 overflow-hidden border-b-2 lg:border-b-0 lg:border-r-2 border-on-surface">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAt5dDA3tXLPD6_F-27bP3sbpbzx9cr4sVZP222QwNJwEwttXd4ffnGX5ooyUE2e91LqN2j3Sk9nGO7Je6s1tdYTYBcc6aeWcDby4dK8l0JyNxG-amwizbrvyZchWDuEG0yUSf6YiL_b9Gl5gzlKBnAEeoZMJrtf7k8QVz_dPfLC1fu9DVwgmJuJ3W4y5C0YR6ny09em1p-ca-Gi0Qb3WIYvdLPtgsknYWYa0SOX3X61-ddAdkG" alt="Classic golden Belgian waffles" class="w-full h-full min-h-[260px] object-cover" data-stitch-original-src="b06bd176feb1ae96===../../images/menu_waffles.jpg">
+              </div>
+              <div class="lg:col-span-5 p-gutter-xl flex flex-col justify-between gap-gutter-lg bg-surface">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span class="font-label text-label-sm uppercase tracking-wider px-gutter-md py-gutter-xs rounded-full bg-brand-yellow text-on-brand-yellow border border-on-surface" data-design-text-token="label-sm">Category 01</span>
+                    <span class="font-label text-label-sm uppercase tracking-wider text-cta-teal" data-design-text-token="label-sm">100% Veg</span>
+                  </div>
+                  <h3 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Waffles</h3>
+                  <p class="font-body text-body-md text-on-surface-muted" data-design-text-token="body-md">
+                    Golden, crisp-edged Belgian waffles served warm from the iron with rich toppings and sauces.
+                  </p>
+                </div>
+                <!-- Placeholder Menu Slots -->
+                <div class="border-t-2 border-outline-soft pt-gutter-md flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-gutter-sm py-gutter-xs border-b border-outline-soft">
+                    <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Signature Waffle Slot 01</span>
+                    <span class="font-label text-label-lg text-brand-slate tabular-nums" data-design-text-token="label-lg">₹ —</span>
+                  </div>
+                  <div class="flex items-center justify-between gap-gutter-sm py-gutter-xs border-b border-outline-soft">
+                    <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Signature Waffle Slot 02</span>
+                    <span class="font-label text-label-lg text-brand-slate tabular-nums" data-design-text-token="label-lg">₹ —</span>
+                  </div>
+                  <div class="flex items-center justify-between gap-gutter-sm py-gutter-xs">
+                    <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Signature Waffle Slot 03</span>
+                    <span class="font-label text-label-lg text-brand-slate tabular-nums" data-design-text-token="label-lg">₹ —</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- 2. Pancakes -->
+            <article data-category="pancakes" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="menu-card bg-peach-soft text-on-brand-peach border-2 border-on-surface rounded-lg overflow-hidden shadow-[5px_5px_0_#0F1B31] flex flex-col">
+              <div class="overflow-hidden border-b-2 border-on-surface">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB_wgaHmeHNO3Ea3wnFfM4Qjhl0GnMhw7d440yMGmuQ4DwLgMmOAtH86cXfTL6GFGplq0cT94BRfwvKG8fJt6bAuc8EklvHga5nWsX5LWV7VHFefH5a9Kp8vo_ebT9a_pri2ErSJFbjHEjgvn-7XWP7EbvoHyACMw8DRynqHx45fgRiuCVkfWUS36kkg3J8c0ZpfEMexzUKrfTC6EXB84Rb6YW7Cl3plSopIki0Wg_sGVj-ikMWiQ" alt="Fluffy golden mini pancakes" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="5444afee5f3f283d===../../images/menu_pancakes.jpg">
+              </div>
+              <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm uppercase tracking-wider text-brand-slate" data-design-text-token="label-sm">Category 02</span>
+                  <h3 class="font-headline text-headline-md text-on-brand-peach" data-design-text-token="headline-md">Pancakes</h3>
+                  <p class="font-body text-body-md text-on-surface-muted" data-design-text-token="body-md">Soft, pillowy stacks layered with warm syrups and sweet finishes.</p>
+                </div>
+                <div class="border-t border-on-surface/20 pt-gutter-sm flex items-center justify-between">
+                  <span class="font-label text-label-sm uppercase tracking-wider text-on-brand-peach" data-design-text-token="label-sm">Menu Items &amp; Prices Placeholder</span>
+                  <span class="font-label text-label-lg text-on-brand-peach tabular-nums" data-design-text-token="label-lg">₹ —</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 3. Waffle Sandwiches -->
+            <article data-category="sandwiches" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="menu-card bg-surface text-on-surface border-2 border-on-surface rounded-lg overflow-hidden shadow-[5px_5px_0_#0F1B31] flex flex-col">
+              <div class="overflow-hidden border-b-2 border-on-surface">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAorTn12IpidPQf_e7FnF-P_P9Y8n8ui7SXihq6lcpByrOLf6dLwUmY8uwq27iTWUyQu7SSKcdF-zAqOphtuPCRw-FeX7rqYxwySWVDA_CRFcEHG484PRtV7nZzHMDAZ86GlQOYgmc3SaG2ZJ1kmjavx3xsXARe8O1o2hk40qVXcc0V3V-0zSRSOCti1XTPqItQVR0PzzYuwgQTmuNsFkp8oddERSKrusry2sKrccu6aFakZVuwRWHYSCqRRuU" alt="Double-layered waffle sandwich" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="ff63c7a8bdccccea===../../images/menu_waffle_sandwich.jpg">
+              </div>
+              <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm uppercase tracking-wider text-brand-slate" data-design-text-token="label-sm">Category 03</span>
+                  <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Waffle Sandwiches</h3>
+                  <p class="font-body text-body-md text-on-surface-muted" data-design-text-token="body-md">Double-crisp waffle pockets packed with creamy fillings.</p>
+                </div>
+                <div class="border-t border-outline-soft pt-gutter-sm flex items-center justify-between">
+                  <span class="font-label text-label-sm uppercase tracking-wider text-on-surface" data-design-text-token="label-sm">Menu Items &amp; Prices Placeholder</span>
+                  <span class="font-label text-label-lg text-brand-slate tabular-nums" data-design-text-token="label-lg">₹ —</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 4. Lollies -->
+            <article data-category="lollies" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="menu-card bg-surface text-on-surface border-2 border-on-surface rounded-lg overflow-hidden shadow-[5px_5px_0_#0F1B31] flex flex-col">
+              <div class="overflow-hidden border-b-2 border-on-surface">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBxS3wSjI1OYhG9SBid_Ygsn2n2YEusvegvC9JdI0sFDUpF3mEgA-EO6eyxh2on2_NmbiAVU5EMO9TBa_Xh55RivFDfnqzkHX_Ax7rZrZNS5utBx5SnNJlA09zyCWwFdAmdJNEzkf4jPfEas1MRhgJgTg5LlbNQywg8zIe-1IM9kwfSxCNnOrZJFcjcBvAVJRoYVmgprk60MG3rWKIEx99ChrnhqdyNX_bYKC08_7v2dfa7LzsG" alt="Waffle lollies on a stick" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="3959498660cfd83a===../../images/menu_lollies.jpg">
+              </div>
+              <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm uppercase tracking-wider text-brand-slate" data-design-text-token="label-sm">Category 04</span>
+                  <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Lollies</h3>
+                  <p class="font-body text-body-md text-on-surface-muted" data-design-text-token="body-md">Handheld waffle-on-a-stick treats dipped and decorated to delight.</p>
+                </div>
+                <div class="border-t border-outline-soft pt-gutter-sm flex items-center justify-between">
+                  <span class="font-label text-label-sm uppercase tracking-wider text-on-surface" data-design-text-token="label-sm">Menu Items &amp; Prices Placeholder</span>
+                  <span class="font-label text-label-lg text-brand-slate tabular-nums" data-design-text-token="label-lg">₹ —</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 5. Sundaes -->
+            <article data-category="sundaes" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="menu-card bg-teal-soft text-on-brand-teal border-2 border-on-surface rounded-lg overflow-hidden shadow-[5px_5px_0_#0F1B31] flex flex-col">
+              <div class="overflow-hidden border-b-2 border-on-surface">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC8s_-dxMoxFu0edUqq2lS-QmpyILKdCkDNgsJZKptmsd9Wlsno0Sdq3SK6IdFKnxHl9-sXrixC4A7ISwc5lL8UfuYc74ZiritDUnYCXGHMmzLK7-MkL55AKeIjoSaqEbCmi-b5IeD2GSCxcXg2ZDwAN7hhIIh3gM01P-a4dS1-N7pKYtqVOrkTWModsJfTrjK5jU62XIM94Cgp4DS97u73vdxHE1TOtK0cav2thffTw7Zr168" alt="Layered waffle sundae" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="96319035b81b3639===../../images/menu_sundaes.jpg">
+              </div>
+              <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm uppercase tracking-wider text-cta-teal" data-design-text-token="label-sm">Category 05</span>
+                  <h3 class="font-headline text-headline-md text-on-brand-teal" data-design-text-token="headline-md">Sundaes</h3>
+                  <p class="font-body text-body-md text-on-surface-muted" data-design-text-token="body-md">Warm waffle bites paired with cool scoops, fudge, and crunch.</p>
+                </div>
+                <div class="border-t border-on-surface/20 pt-gutter-sm flex items-center justify-between">
+                  <span class="font-label text-label-sm uppercase tracking-wider text-on-brand-teal" data-design-text-token="label-sm">Menu Items &amp; Prices Placeholder</span>
+                  <span class="font-label text-label-lg text-cta-teal tabular-nums" data-design-text-token="label-lg">₹ —</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 6. Shakes and Beverages (Wide Card) -->
+            <article data-category="shakes" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="menu-card md:col-span-2 bg-brand-yellow text-on-brand-yellow border-2 border-on-surface rounded-lg overflow-hidden shadow-[6px_6px_0_#0F1B31] grid grid-cols-1 lg:grid-cols-12">
+              <div class="lg:col-span-5 p-gutter-xl flex flex-col justify-between gap-gutter-lg order-2 lg:order-1">
+                <div class="flex flex-col gap-gutter-sm">
+                  <span class="font-label text-label-sm uppercase tracking-wider px-gutter-md py-gutter-xs rounded-full bg-surface text-on-surface border border-on-surface self-start" data-design-text-token="label-sm">Category 06</span>
+                  <h3 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-brand-yellow" data-design-text-token="headline-lg">Shakes and Beverages</h3>
+                  <p class="font-body text-body-md text-on-brand-yellow" data-design-text-token="body-md">
+                    Thick, indulgent shakes and refreshing café pours crafted to pair with every waffle.
+                  </p>
+                </div>
+                <div class="border-t-2 border-on-brand-yellow/25 pt-gutter-md flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-gutter-sm py-gutter-xs border-b border-on-brand-yellow/20">
+                    <span class="font-title text-title-md text-on-brand-yellow" data-design-text-token="title-md">Beverage Slot 01</span>
+                    <span class="font-label text-label-lg text-on-brand-yellow tabular-nums" data-design-text-token="label-lg">₹ —</span>
+                  </div>
+                  <div class="flex items-center justify-between gap-gutter-sm py-gutter-xs">
+                    <span class="font-title text-title-md text-on-brand-yellow" data-design-text-token="title-md">Beverage Slot 02</span>
+                    <span class="font-label text-label-lg text-on-brand-yellow tabular-nums" data-design-text-token="label-lg">₹ —</span>
+                  </div>
+                </div>
+              </div>
+              <div class="lg:col-span-7 overflow-hidden border-b-2 lg:border-b-0 lg:border-l-2 border-on-surface order-1 lg:order-2">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC-b5AlF0D-8TdG4MP-7Hyc9NeaczI3iAWU-C3P8VdPBYX7KLg57PfqufHFKhHlurHBUEhmNhxVMy5IgteQaZYE9vPgH7U-CauULadWSqRBkElfAXRRE2g0hisLfQC9-WhPoTPIvyhxS34aWha_EbEyO38uf-uA0ki8gzaxHHPS3WWtt5N3j4U590QEowrpqYRTcOCtc7XVzImhztokAPRovZE9PQUVeiglqr-w5gbdu0PBMa8" alt="Thick chocolate caramel milkshake with mini waffle garnish" class="w-full h-full min-h-[260px] object-cover" data-stitch-original-src="f8203e26419045f6===../../images/menu_shakes.jpg">
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. BESTSELLERS: THE WAFFCHA CRAVINGS -->
+      <section id="bestsellers" class="bg-surface text-on-surface py-section px-gutter-md md:px-gutter-xl border-b-2 border-on-surface">
+        <div class="max-w-[1280px] mx-auto">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg mb-gutter-xl">
+            <div>
+              <span class="font-editorial italic text-editorial-italic text-brand-slate" data-design-text-token="editorial-italic">
+                Most loved on Boring Road
+              </span>
+              <h2 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface uppercase tracking-tight" data-design-text-token="display-lg">
+                THE WAFFCHA CRAVINGS
+              </h2>
+            </div>
+            <span class="font-label text-label-sm uppercase tracking-wider px-gutter-md py-gutter-xs rounded-full bg-brand-peach text-on-brand-peach border-2 border-on-surface self-start md:self-auto" data-design-text-token="label-sm">
+              Editorial Bestsellers
+            </span>
+          </div>
+
+          <!-- Asymmetrical Editorial Spread -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
+            <!-- Left Tall Portrait Feature -->
+            <div class="lg:col-span-5 flex flex-col justify-between bg-cream-soft border-2 border-on-surface rounded-lg overflow-hidden shadow-[6px_6px_0_#0F1B31]">
+              <div class="overflow-hidden border-b-2 border-on-surface">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAu3Xzjvvm2C2JqDHK5ydRl_XGmadMHxcBWhEN6xWru5AfU3J2oh98H3K8Bc33WQSyFLYOzeiSi6Ig4TD-Bl-jTHSAitR6jvshrBONnfFzPHyCbQ1ref5kDdHAJumTtF4vlKLx5_snuHnlj0Y4qphljr1pKlKkdK10L3de2Ka12Oop0_i35mHnDyNrWybmhjx_nTQnCX7-VJIyGkq2EUeMsAvxjulmHmtHk0aVksIsLJ1sJWQ8Zw3NKF0EuVw5W" alt="Signature loaded chocolate berry waffle" class="w-full aspect-[3/4] object-cover" data-stitch-original-src="72938515977d21e0===../../images/bestseller_craving_1.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between">
+                  <span class="font-label text-label-sm uppercase tracking-wider text-cta-teal" data-design-text-token="label-sm">House Favourite 01</span>
+                  <span class="font-label text-label-lg text-on-surface tabular-nums" data-design-text-token="label-lg">₹ —</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Featured Waffle Placeholder</h3>
+                <p class="font-body text-body-md text-on-surface-muted" data-design-text-token="body-md">
+                  Description and pricing to be populated from the official Waffcha café menu.
+                </p>
+              </div>
+            </div>
+
+            <!-- Right Stacked Editorial Feature + Pull Quote -->
+            <div class="lg:col-span-7 flex flex-col justify-between gap-gutter-xl">
+              <div class="bg-brand-yellow border-2 border-on-surface rounded-lg p-gutter-xl shadow-[6px_6px_0_#0F1B31] flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-sm uppercase tracking-wider text-on-brand-yellow" data-design-text-token="label-sm">Café Note</span>
+                <p class="font-editorial italic text-headline-lg-mobile md:text-headline-lg text-on-brand-yellow text-pretty" data-design-text-token="headline-lg">
+                  “Warm, crisp, golden, and 100% vegetarian—made to turn an ordinary evening into a celebration.”
+                </p>
+              </div>
+
+              <div class="flex-1 bg-peach-soft border-2 border-on-surface rounded-lg overflow-hidden shadow-[6px_6px_0_#0F1B31] grid grid-cols-1 md:grid-cols-12">
+                <div class="md:col-span-7 overflow-hidden border-b-2 md:border-b-0 md:border-r-2 border-on-surface">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAoIjJkxpLG4SlTijz2FxD5VM4Kr5Jem4Qu_J0Fs98CFcF3fBaCf9cyoV_cbzBOGH4iVJ_jJzeGRrDw1VgXaxyDLuA_p3beyNVVVdSUS0USm8vhGaAF3Dztp0YawsKHUoads7d488fqcQBJnBLGaU26P-lnXhcn3BIR71v6SlSI1bsk4GgrzP6qajGNGQFDaR0f4nKeQX8u1K3gCdb7gB9ZNUKdRbtgiPkftu4wtyr3uMtU2yhkQTPUrGp0vTne" alt="Warm waffle sundae with melting vanilla ice cream" class="w-full h-full min-h-[240px] object-cover" data-stitch-original-src="264b90329425dda0===../../images/bestseller_craving_2.jpg">
+                </div>
+                <div class="md:col-span-5 p-gutter-lg flex flex-col justify-between gap-gutter-md">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm uppercase tracking-wider text-cta-teal" data-design-text-token="label-sm">House Favourite 02</span>
+                    <h3 class="font-headline text-headline-md text-on-brand-peach" data-design-text-token="headline-md">Featured Sundae Placeholder</h3>
+                    <p class="font-body text-body-md text-on-surface-muted text-balance" data-design-text-token="body-md">
+                      Official bestseller name and price slot.
+                    </p>
+                  </div>
+                  <div class="flex items-center justify-between pt-gutter-sm border-t border-on-surface/20">
+                    <span class="font-label text-label-lg text-on-brand-peach tabular-nums" data-design-text-token="label-lg">₹ —</span>
+                    <a href="#menu" class="font-label text-label-sm uppercase tracking-wider text-cta-teal underline" data-design-text-token="label-sm">Full Menu</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. OUR STORY: THE SWEET SIDE OF LIFE. (Peach + Golden Yellow) -->
+      <section id="story" class="bg-brand-peach text-on-brand-peach py-section px-gutter-md md:px-gutter-xl border-b-2 border-on-surface">
+        <div class="max-w-[1280px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+          <!-- Left: Story Copy + 1995 Badge Reference -->
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-20 h-20 rounded-full overflow-hidden border-2 border-on-surface bg-brand-yellow shadow-[3px_3px_0_#0F1B31] shrink-0">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBnld7JtYyL9_daeavZ_d52LniA1SI6HFhQ1LgNDfUcsbIuTSVYUSLi3b0074ZOKkE-128_ZcAs_7OIpiLrfcxTzuir2gEcxMYR80te3YKMwp5hW_IGl8GftExNi0k8SvdiOM7MDUc_OgrTRzOozGsuwyV7VdMGL7nfSQem_h_O10KURI5P4haRMtFGtIqDux3xLStqn3lDJZ2EOnM68w1UPubnz9Xmrt1CYV3OIix1BT3QMQ0Ch76mlFGS" alt="Waffcha 1995 Logo" class="w-full h-full object-cover bg-brand-yellow" data-stitch-original-src="a64a24961877d0bf===../../images/waffcha_brand_logo.jpg">
+              </div>
+              <div class="flex flex-col">
+                <span class="font-label text-label-sm uppercase tracking-widest text-on-brand-peach" data-design-text-token="label-sm">Established Identity</span>
+                <span class="font-editorial italic text-editorial-italic text-on-brand-peach" data-design-text-token="editorial-italic">Featuring “1995” on our signature badge</span>
+              </div>
+            </div>
+
+            <h2 class="font-display text-display-lg-mobile md:text-display-lg text-on-brand-peach uppercase tracking-tight" data-design-text-token="display-lg">
+              THE SWEET SIDE OF LIFE.
+            </h2>
+
+            <p class="font-body text-body-lg text-on-brand-peach max-w-prose text-pretty" data-design-text-token="body-lg">
+              Right on Boring Road in Patna, Waffcha brings together the unmistakable cheer of our bright golden-yellow storefront, our scalloped peach emblem marked “1995”, and a 100% vegetarian kitchen dedicated to fresh desserts.
+            </p>
+            <p class="font-body text-body-md text-on-brand-peach max-w-prose text-pretty" data-design-text-token="body-md">
+              Every visit is built around simple, joyful moments—warm waffles, fluffy pancakes, lollies, sundaes, and shakes shared with friends and family.
+            </p>
+
+            <!-- Yellow Callout Strip -->
+            <div class="bg-brand-yellow text-on-brand-yellow border-2 border-on-surface rounded-md p-gutter-lg shadow-[4px_4px_0_#0F1B31] flex flex-wrap items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">verified</span>
+                <span class="font-headline text-headline-md" data-design-text-token="headline-md">100% Vegetarian Kitchen</span>
+              </div>
+              <span class="font-label text-label-sm uppercase tracking-wider px-gutter-md py-gutter-xs rounded-full bg-cta-teal text-on-cta-teal border border-on-surface" data-design-text-token="label-sm">Boring Road, Patna</span>
+            </div>
+          </div>
+
+          <!-- Right: Physical Storefront Photo + Café Vibe Photo -->
+          <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-12 gap-gutter-md items-start">
+            <div class="sm:col-span-12 rounded-lg overflow-hidden border-2 border-on-surface bg-surface shadow-[6px_6px_0_#0F1B31]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDHtLKKdpjcwif6Lwwd2oMsmZUlkxJZJAMQI3r_ACFDKTPjp6TbEuuD6DRorEfWmKBKtKfg3Ht-yIH5Y1E-Q78mWE_46Zyj8YELAyPiL63r1hYhS_ovXEAw_MHyBbcnxrFSSBCKIUuXXPTtqtqzcbCHvqs9vCOyX33IZZ0zrpgtvlZt5-ZfCMglzxU0IyDx6DgFp4w1aRZwkL0KwX2i1qSESA1sFDwu6bgsD-EnKMtln_6OPAaBTxZs-w" alt="Waffcha physical storefront on Boring Road, Patna with yellow fascia and 100% VEG sign" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="9ccc02209827c459===../../uploads/screenshot-2026-12-23-195604-b6e9b2.png">
+              <div class="px-gutter-lg py-gutter-sm bg-surface border-t-2 border-on-surface flex items-center justify-between">
+                <span class="font-label text-label-sm uppercase tracking-wider text-on-surface" data-design-text-token="label-sm">Our Physical Storefront</span>
+                <span class="font-editorial italic text-body-md text-brand-slate" data-design-text-token="body-md">Patna, Bihar</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 5. GALLERY (Magazine-Style Varied Proportions) -->
+      <section id="gallery" class="bg-cream-soft text-on-cream py-section px-gutter-md md:px-gutter-xl border-b-2 border-on-surface">
+        <div class="max-w-[1280px] mx-auto">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+            <div>
+              <span class="font-editorial italic text-editorial-italic text-cta-teal" data-design-text-token="editorial-italic">
+                Inside &amp; on the plate
+              </span>
+              <h2 class="font-display text-display-lg-mobile md:text-display-lg text-on-cream uppercase tracking-tight" data-design-text-token="display-lg">
+                CAFÉ GALLERY
+              </h2>
+            </div>
+            <p class="font-body text-body-md text-on-surface-muted max-w-md" data-design-text-token="body-md">
+              A glimpse of our waffles, pancakes, sundaes, shakes, and the warm golden energy of Waffcha.
+            </p>
+          </div>
+
+          <!-- Varied-Proportion Magazine Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-lg">
+            <figure class="md:col-span-7 rounded-lg overflow-hidden border-2 border-on-surface bg-surface shadow-[4px_4px_0_#0F1B31]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAsEmK2_YLqKUglr6XEiFBFR-9BOXMgxG_3NcuGuZnaXpLaXrBD4A62rgVnL_yG_BPoHUtcZNwhZH5IqCaDltdQG2TGcASsUVjZtxuodTH95_MfEvhxWSVESyprN3R4sIPAiqB3M45gCpNqySYzxOo8JnRX1i63APmC4iwysRmZ2zz0v7ZSvi8wk00Sl18CIOhnLvKtUM53krde80Z2lwCEUzj7I97xMHGq5eEe0mkT0y2DqDsTYeU1W15q" alt="Sunlit Waffcha dessert café counter and freshly plated waffles" class="w-full h-full min-h-[260px] object-cover" data-stitch-original-src="5d941b421abfccc5===../../images/gallery_cafe_vibe.jpg">
+            </figure>
+            <figure class="md:col-span-5 rounded-lg overflow-hidden border-2 border-on-surface bg-surface shadow-[4px_4px_0_#0F1B31]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBxS3wSjI1OYhG9SBid_Ygsn2n2YEusvegvC9JdI0sFDUpF3mEgA-EO6eyxh2on2_NmbiAVU5EMO9TBa_Xh55RivFDfnqzkHX_Ax7rZrZNS5utBx5SnNJlA09zyCWwFdAmdJNEzkf4jPfEas1MRhgJgTg5LlbNQywg8zIe-1IM9kwfSxCNnOrZJFcjcBvAVJRoYVmgprk60MG3rWKIEx99ChrnhqdyNX_bYKC08_7v2dfa7LzsG" alt="Chocolate dipped waffle lollies" class="w-full h-full min-h-[260px] object-cover" data-stitch-original-src="3959498660cfd83a===../../images/menu_lollies.jpg">
+            </figure>
+            <figure class="md:col-span-4 rounded-lg overflow-hidden border-2 border-on-surface bg-surface shadow-[4px_4px_0_#0F1B31]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB_wgaHmeHNO3Ea3wnFfM4Qjhl0GnMhw7d440yMGmuQ4DwLgMmOAtH86cXfTL6GFGplq0cT94BRfwvKG8fJt6bAuc8EklvHga5nWsX5LWV7VHFefH5a9Kp8vo_ebT9a_pri2ErSJFbjHEjgvn-7XWP7EbvoHyACMw8DRynqHx45fgRiuCVkfWUS36kkg3J8c0ZpfEMexzUKrfTC6EXB84Rb6YW7Cl3plSopIki0Wg_sGVj-ikMWiQ" alt="Mini pancakes with maple syrup" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="5444afee5f3f283d===../../images/menu_pancakes.jpg">
+            </figure>
+            <figure class="md:col-span-4 rounded-lg overflow-hidden border-2 border-on-surface bg-surface shadow-[4px_4px_0_#0F1B31]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC8s_-dxMoxFu0edUqq2lS-QmpyILKdCkDNgsJZKptmsd9Wlsno0Sdq3SK6IdFKnxHl9-sXrixC4A7ISwc5lL8UfuYc74ZiritDUnYCXGHMmzLK7-MkL55AKeIjoSaqEbCmi-b5IeD2GSCxcXg2ZDwAN7hhIIh3gM01P-a4dS1-N7pKYtqVOrkTWModsJfTrjK5jU62XIM94Cgp4DS97u73vdxHE1TOtK0cav2thffTw7Zr168" alt="Layered waffle sundae" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="96319035b81b3639===../../images/menu_sundaes.jpg">
+            </figure>
+            <figure class="md:col-span-4 rounded-lg overflow-hidden border-2 border-on-surface bg-surface shadow-[4px_4px_0_#0F1B31]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC-b5AlF0D-8TdG4MP-7Hyc9NeaczI3iAWU-C3P8VdPBYX7KLg57PfqufHFKhHlurHBUEhmNhxVMy5IgteQaZYE9vPgH7U-CauULadWSqRBkElfAXRRE2g0hisLfQC9-WhPoTPIvyhxS34aWha_EbEyO38uf-uA0ki8gzaxHHPS3WWtt5N3j4U590QEowrpqYRTcOCtc7XVzImhztokAPRovZE9PQUVeiglqr-w5gbdu0PBMa8" alt="Thick chocolate shake" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="f8203e26419045f6===../../images/menu_shakes.jpg">
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. LOCATION SECTION (Boring Road, Patna, Bihar) -->
+      <section id="visit" class="bg-surface text-on-surface py-section px-gutter-md md:px-gutter-xl border-b-2 border-on-surface">
+        <div class="max-w-[1280px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
+
+          <!-- Left: Colorful Location Details Card -->
+          <div class="lg:col-span-5 bg-peach-soft text-on-brand-peach border-2 border-on-surface rounded-lg p-gutter-xl shadow-[6px_6px_0_#0F1B31] flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-sm uppercase tracking-wider px-gutter-md py-gutter-xs rounded-full bg-cta-teal text-on-cta-teal border border-on-surface self-start" data-design-text-token="label-sm">Visit Us</span>
+              <h2 class="font-display text-headline-lg-mobile md:text-headline-lg text-on-brand-peach uppercase" data-design-text-token="headline-lg">
+                WAFFCHA, BORING ROAD
+              </h2>
+              <p class="font-body text-body-md text-on-surface-muted" data-design-text-token="body-md">
+                Drop by our bright yellow storefront for fresh waffles, pancakes, sundaes, and shakes.
+              </p>
+            </div>
+
+            <div class="flex flex-col gap-gutter-md border-t-2 border-on-surface/15 pt-gutter-lg">
+              <div class="flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-cta-teal text-[22px] mt-0.5" aria-hidden="true">location_on</span>
+                <div>
+                  <span class="font-label text-label-sm uppercase tracking-wider text-brand-slate block" data-design-text-token="label-sm">Address</span>
+                  <span class="font-title text-title-md text-on-brand-peach" data-design-text-token="title-md">Waffcha, Boring Road, Patna, Bihar</span>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-cta-teal text-[22px] mt-0.5" aria-hidden="true">call</span>
+                <div>
+                  <span class="font-label text-label-sm uppercase tracking-wider text-brand-slate block" data-design-text-token="label-sm">Contact Number</span>
+                  <span class="font-title text-title-md text-on-brand-peach tabular-nums" data-design-text-token="title-md">+91 ••••• ••••• (Placeholder)</span>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-cta-teal text-[22px] mt-0.5" aria-hidden="true">schedule</span>
+                <div>
+                  <span class="font-label text-label-sm uppercase tracking-wider text-brand-slate block" data-design-text-token="label-sm">Opening Hours</span>
+                  <span class="font-title text-title-md text-on-brand-peach" data-design-text-token="title-md">Daily · Hours Placeholder</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Directions CTA -->
+            <!-- COMPONENT: button-with-icon -->
+            <a href="https://maps.google.com/?q=Boring+Road,+Patna,+Bihar" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-cta-teal text-on-cta-teal border-2 border-on-surface shadow-[4px_4px_0_#0F1B31] hover:-translate-y-0.5 transition-transform duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">near_me</span>
+              <span class="font-label text-label-lg uppercase tracking-wider" data-design-text-token="label-lg">Get Directions</span>
+            </a>
+          </div>
+
+          <!-- Right: Google Maps Integration Placeholder -->
+          <div class="lg:col-span-7 bg-cream border-2 border-on-surface rounded-lg overflow-hidden shadow-[6px_6px_0_#0F1B31] flex flex-col justify-between min-h-[360px]">
+            <div class="bg-brand-yellow border-b-2 border-on-surface px-gutter-lg py-gutter-sm flex items-center justify-between">
+              <span class="font-label text-label-sm uppercase tracking-wider text-on-brand-yellow" data-design-text-token="label-sm">Google Maps Integration Placeholder</span>
+              <span class="font-label text-label-sm text-on-brand-yellow" data-design-text-token="label-sm">Patna, Bihar</span>
+            </div>
+            <div class="flex-1 p-gutter-xl flex flex-col items-center justify-center text-center gap-gutter-md bg-cream-soft">
+              <div class="w-16 h-16 rounded-full bg-cta-teal text-on-cta-teal border-2 border-on-surface flex items-center justify-center shadow-[3px_3px_0_#0F1B31]">
+                <span class="material-symbols-outlined text-[32px]" aria-hidden="true">pin_drop</span>
+              </div>
+              <h3 class="font-headline text-headline-md text-on-cream" data-design-text-token="headline-md">Waffcha — Boring Road, Patna</h3>
+              <p class="font-body text-body-md text-on-surface-muted max-w-md" data-design-text-token="body-md">
+                Interactive Google Maps embed will be connected here with the exact café coordinates and live directions.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 7. FOOTER (Strong Golden-Yellow Background) -->
+    <footer class="bg-brand-yellow text-on-brand-yellow py-section px-gutter-md md:px-gutter-xl">
+      <div class="max-w-[1280px] mx-auto flex flex-col gap-gutter-xl">
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl items-start">
+          <!-- Brand Logo Column -->
+          <div class="md:col-span-5 flex flex-col items-start gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-24 h-24 rounded-full overflow-hidden border-2 border-on-surface bg-brand-yellow shadow-[4px_4px_0_#0F1B31]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBnld7JtYyL9_daeavZ_d52LniA1SI6HFhQ1LgNDfUcsbIuTSVYUSLi3b0074ZOKkE-128_ZcAs_7OIpiLrfcxTzuir2gEcxMYR80te3YKMwp5hW_IGl8GftExNi0k8SvdiOM7MDUc_OgrTRzOozGsuwyV7VdMGL7nfSQem_h_O10KURI5P4haRMtFGtIqDux3xLStqn3lDJZ2EOnM68w1UPubnz9Xmrt1CYV3OIix1BT3QMQ0Ch76mlFGS" alt="Official Waffcha 1995 scalloped badge logo" class="w-full h-full object-cover bg-brand-yellow" data-stitch-original-src="a64a24961877d0bf===../../images/waffcha_brand_logo.jpg">
+              </div>
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-cta-teal text-on-cta-teal border-2 border-on-surface shadow-[2px_2px_0_#0F1B31]">
+                <span class="w-2.5 h-2.5 rounded-full bg-surface" aria-hidden="true"></span>
+                <span class="font-label text-label-sm uppercase tracking-wider" data-design-text-token="label-sm">100% VEG</span>
+              </span>
+            </div>
+            <p class="font-display text-headline-md text-on-brand-yellow uppercase tracking-tight" data-design-text-token="headline-md">
+              GOOD FOOD. GREAT MOOD. THAT&#39;S WAFFCHA.
+            </p>
+          </div>
+
+          <!-- Navigation Column -->
+          <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm uppercase tracking-widest text-on-brand-yellow" data-design-text-token="label-sm">Explore</span>
+            <a href="#home" class="font-body text-body-md text-on-brand-yellow hover:underline" data-design-text-token="body-md">Home</a>
+            <a href="#menu" class="font-body text-body-md text-on-brand-yellow hover:underline" data-design-text-token="body-md">Menu</a>
+            <a href="#story" class="font-body text-body-md text-on-brand-yellow hover:underline" data-design-text-token="body-md">Our Story</a>
+            <a href="#gallery" class="font-body text-body-md text-on-brand-yellow hover:underline" data-design-text-token="body-md">Gallery</a>
+            <a href="#visit" class="font-body text-body-md text-on-brand-yellow hover:underline" data-design-text-token="body-md">Visit Us</a>
+          </div>
+
+          <!-- Contact & Social Column -->
+          <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm uppercase tracking-widest text-on-brand-yellow" data-design-text-token="label-sm">Visit &amp; Connect</span>
+            <p class="font-body text-body-md text-on-brand-yellow" data-design-text-token="body-md">Boring Road, Patna, Bihar</p>
+            <p class="font-body text-body-md text-on-brand-yellow tabular-nums" data-design-text-token="body-md">Phone: +91 ••••• ••••• (Placeholder)</p>
+            <a href="#visit" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-on-brand-yellow hover:underline pt-gutter-xs" data-design-text-token="label-lg">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">photo_camera</span>
+              <span>Instagram (@waffcha placeholder)</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="border-t-2 border-on-brand-yellow/25 pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+          <span class="font-label text-label-sm text-on-brand-yellow" data-design-text-token="label-sm">© Waffcha · Boring Road, Patna, Bihar</span>
+          <span class="font-editorial italic text-body-md text-on-brand-yellow" data-design-text-token="body-md">100% Vegetarian Dessert &amp; Waffle Café</span>
+        </div>
+
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const toggleBtn = document.getElementById('mobile-menu-toggle');
+      const mobilePanel = document.getElementById('mobile-menu-panel');
+      if (toggleBtn && mobilePanel) {
+        toggleBtn.addEventListener('click', function () {
+          const isHidden = mobilePanel.hasAttribute('hidden');
+          if (isHidden) {
+            mobilePanel.removeAttribute('hidden');
+            toggleBtn.setAttribute('aria-expanded', 'true');
+          } else {
+            mobilePanel.setAttribute('hidden', '');
+            toggleBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+        mobilePanel.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            mobilePanel.setAttribute('hidden', '');
+            toggleBtn.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      const filterBtns = document.querySelectorAll('.menu-filter-btn');
+      const menuCards = document.querySelectorAll('.menu-card');
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const target = btn.getAttribute('data-filter');
+          filterBtns.forEach(function (b) {
+            b.classList.remove('bg-on-cream', 'text-surface', 'border-on-cream');
+            b.classList.add('bg-surface', 'text-on-surface', 'border-on-surface');
+          });
+          btn.classList.remove('bg-surface', 'text-on-surface', 'border-on-surface');
+          btn.classList.add('bg-on-cream', 'text-surface', 'border-on-cream');
+
+          menuCards.forEach(function (card) {
+            const cat = card.getAttribute('data-category');
+            if (target === 'all' || cat === target) {
+              card.removeAttribute('hidden');
+            } else {
+              card.setAttribute('hidden', '');
+            }
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

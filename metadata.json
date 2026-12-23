@@ -1,0 +1,6 @@
+{
+  "name": "Waffcha — 100% Veg Waffle & Dessert Café",
+  "description": "Official brand website for Waffcha, a 100% vegetarian waffle and dessert café on Boring Road, Patna.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
